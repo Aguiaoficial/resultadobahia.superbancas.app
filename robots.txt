@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resultadobahia.superbancas.app/sitemap.xml
