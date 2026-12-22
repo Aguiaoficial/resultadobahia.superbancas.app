@@ -12,7 +12,7 @@
     "2026-12-16"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "65cc3cc66dfe75c615a3e390bb490c442018ccc51faf0886566d19563d154f48",
+  "revision": "a6299737227d2c03c651baa67873627602316d56723c4c17d7437dbc1fb92c11",
   "resultados": [
     {
       "id": "2026-12-22|12:20",
@@ -178,6 +178,421 @@
         "4516",
         "4410",
         "3598"
+      ]
+    },
+    {
+      "id": "2026-12-21|21:20",
+      "date": "2026-12-21",
+      "time": "21:20",
+      "name": "PARATODOS BAHIA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "9451",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 2,
+          "number": "3398",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 3,
+          "number": "6293",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 4,
+          "number": "3832",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 5,
+          "number": "9100",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 6,
+          "number": "3590",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 7,
+          "number": "2086",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 8,
+          "number": "1505",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 9,
+          "number": "9664",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 10,
+          "number": "3107",
+          "group": 2,
+          "animal": "Águia"
+        }
+      ],
+      "extras": [],
+      "updatedAt": "2026-12-22T15:04:07-03:00",
+      "datetime": "2026-12-21T21:20:00-03:00",
+      "numeros": [
+        "9451",
+        "3398",
+        "6293",
+        "3832",
+        "9100",
+        "3590",
+        "2086",
+        "1505",
+        "9664",
+        "3107"
+      ]
+    },
+    {
+      "id": "2026-12-21|19:20",
+      "date": "2026-12-21",
+      "time": "19:20",
+      "name": "PARATODOS BAHIA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "2832",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 2,
+          "number": "0430",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 3,
+          "number": "8959",
+          "group": 15,
+          "animal": "Jacaré"
+        },
+        {
+          "position": 4,
+          "number": "3612",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 5,
+          "number": "7379",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 6,
+          "number": "1265",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 7,
+          "number": "6884",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 8,
+          "number": "5961",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 9,
+          "number": "1974",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 10,
+          "number": "5405",
+          "group": 2,
+          "animal": "Águia"
+        }
+      ],
+      "extras": [],
+      "updatedAt": "2026-12-22T15:04:07-03:00",
+      "datetime": "2026-12-21T19:20:00-03:00",
+      "numeros": [
+        "2832",
+        "0430",
+        "8959",
+        "3612",
+        "7379",
+        "1265",
+        "6884",
+        "5961",
+        "1974",
+        "5405"
+      ]
+    },
+    {
+      "id": "2026-12-21|15:20",
+      "date": "2026-12-21",
+      "time": "15:20",
+      "name": "PARATODOS BAHIA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "1457",
+          "group": 15,
+          "animal": "Jacaré"
+        },
+        {
+          "position": 2,
+          "number": "5231",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 3,
+          "number": "6843",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 4,
+          "number": "2922",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 5,
+          "number": "4157",
+          "group": 15,
+          "animal": "Jacaré"
+        },
+        {
+          "position": 6,
+          "number": "4857",
+          "group": 15,
+          "animal": "Jacaré"
+        },
+        {
+          "position": 7,
+          "number": "9898",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 8,
+          "number": "0287",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 9,
+          "number": "8834",
+          "group": 9,
+          "animal": "Cobra"
+        },
+        {
+          "position": 10,
+          "number": "7173",
+          "group": 19,
+          "animal": "Pavão"
+        }
+      ],
+      "extras": [],
+      "updatedAt": "2026-12-22T15:04:07-03:00",
+      "datetime": "2026-12-21T15:20:00-03:00",
+      "numeros": [
+        "1457",
+        "5231",
+        "6843",
+        "2922",
+        "4157",
+        "4857",
+        "9898",
+        "0287",
+        "8834",
+        "7173"
+      ]
+    },
+    {
+      "id": "2026-12-21|12:20",
+      "date": "2026-12-21",
+      "time": "12:20",
+      "name": "PARATODOS BAHIA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "8237",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 2,
+          "number": "4710",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 3,
+          "number": "4469",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 4,
+          "number": "5626",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 5,
+          "number": "9848",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 6,
+          "number": "7536",
+          "group": 9,
+          "animal": "Cobra"
+        },
+        {
+          "position": 7,
+          "number": "9642",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 8,
+          "number": "2301",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 9,
+          "number": "7263",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 10,
+          "number": "9631",
+          "group": 8,
+          "animal": "Camelo"
+        }
+      ],
+      "extras": [],
+      "updatedAt": "2026-12-22T15:04:07-03:00",
+      "datetime": "2026-12-21T12:20:00-03:00",
+      "numeros": [
+        "8237",
+        "4710",
+        "4469",
+        "5626",
+        "9848",
+        "7536",
+        "9642",
+        "2301",
+        "7263",
+        "9631"
+      ]
+    },
+    {
+      "id": "2026-12-21|10:20",
+      "date": "2026-12-21",
+      "time": "10:20",
+      "name": "PARATODOS BAHIA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "1218",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 2,
+          "number": "7205",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 3,
+          "number": "0267",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 4,
+          "number": "1455",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 5,
+          "number": "2242",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 6,
+          "number": "2792",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 7,
+          "number": "6904",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 8,
+          "number": "1215",
+          "group": 4,
+          "animal": "Borboleta"
+        },
+        {
+          "position": 9,
+          "number": "7040",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 10,
+          "number": "6905",
+          "group": 2,
+          "animal": "Águia"
+        }
+      ],
+      "extras": [],
+      "updatedAt": "2026-12-22T15:04:07-03:00",
+      "datetime": "2026-12-21T10:20:00-03:00",
+      "numeros": [
+        "1218",
+        "7205",
+        "0267",
+        "1455",
+        "2242",
+        "2792",
+        "6904",
+        "1215",
+        "7040",
+        "6905"
       ]
     }
   ]
