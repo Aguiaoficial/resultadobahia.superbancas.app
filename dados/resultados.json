@@ -12,8 +12,91 @@
     "2026-12-21"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "39f8ff17bb1c3a8153839b7e9230a2c97a8a715ce3eea2fb67a7fd7508f73857",
+  "revision": "bcc64225437e3a7d7b204e7dcc4e337b4a153b7da3eab96bd7f93415c5fb9dd5",
   "resultados": [
+    {
+      "id": "2026-12-27|12:20",
+      "date": "2026-12-27",
+      "time": "12:20",
+      "name": "PARATODOS BAHIA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "6303",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 2,
+          "number": "4041",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 3,
+          "number": "2207",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 4,
+          "number": "6098",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 5,
+          "number": "7974",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 6,
+          "number": "5132",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 7,
+          "number": "4294",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 8,
+          "number": "4982",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 9,
+          "number": "0804",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 10,
+          "number": "6111",
+          "group": 3,
+          "animal": "Burro"
+        }
+      ],
+      "extras": [],
+      "updatedAt": "2026-12-27T12:28:53-03:00",
+      "datetime": "2026-12-27T12:20:00-03:00",
+      "numeros": [
+        "6303",
+        "4041",
+        "2207",
+        "6098",
+        "7974",
+        "5132",
+        "4294",
+        "4982",
+        "0804",
+        "6111"
+      ]
+    },
     {
       "id": "2026-12-27|10:20",
       "date": "2026-12-27",
