@@ -12,8 +12,91 @@
     "2026-12-27"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "4a527a5c1a9c3adcd4c8ed7b4b81e00ff3a52ec1d5eb54dde9353e85368286c0",
+  "revision": "a0f00ce55db40494c21e6366abab9941e761ced20569852b4804074d89658966",
   "resultados": [
+    {
+      "id": "2027-01-02|12:20",
+      "date": "2027-01-02",
+      "time": "12:20",
+      "name": "PARATODOS BAHIA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "7334",
+          "group": 9,
+          "animal": "Cobra"
+        },
+        {
+          "position": 2,
+          "number": "4055",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 3,
+          "number": "1342",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 4,
+          "number": "2595",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 5,
+          "number": "1710",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 6,
+          "number": "0768",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 7,
+          "number": "4579",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 8,
+          "number": "4028",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 9,
+          "number": "3024",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 10,
+          "number": "3782",
+          "group": 21,
+          "animal": "Touro"
+        }
+      ],
+      "extras": [],
+      "updatedAt": "2027-01-02T12:28:54-03:00",
+      "datetime": "2027-01-02T12:20:00-03:00",
+      "numeros": [
+        "7334",
+        "4055",
+        "1342",
+        "2595",
+        "1710",
+        "0768",
+        "4579",
+        "4028",
+        "3024",
+        "3782"
+      ]
+    },
     {
       "id": "2027-01-02|10:20",
       "date": "2027-01-02",
